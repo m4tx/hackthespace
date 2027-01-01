@@ -1,4 +1,4 @@
-FROM docker.io/library/rust:1.99 AS builder
+FROM docker.io/library/rust:1.101 AS builder
 WORKDIR /usr/src/hackthespace
 COPY . .
 RUN cargo install --path . --locked
